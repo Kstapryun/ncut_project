@@ -352,6 +352,15 @@
 </header>
 
 <!-- 價格列 -->
+<section aria-label="市場寵物" style="padding:12px 16px;background:#fff7e8;border-bottom:1px solid #e5cba1;color:#35281e">
+  <details id="marketPetCard">
+    <summary style="cursor:pointer"><span id="marketPetFace" aria-hidden="true" style="font-size:1.5rem;vertical-align:middle">🐾</span>
+      <strong>市場寵物</strong> · <span id="marketPetLabel" aria-live="polite">等待行情</span>
+    </summary>
+    <p id="marketPetDetail" style="margin:8px 0 0;line-height:1.55"></p>
+    <p style="margin:4px 0 0;line-height:1.55">觀察 BTC、ETH、SOL、BNB、DOGE 的 24 小時漲跌，不代表全市場或個人損益。至少四幣上漲為偏強，至少四幣下跌為偏弱，其餘為分歧。不是買賣訊號。</p>
+  </details>
+</section>
 <div class="price-bar" id="priceBar"></div>
 
 <div class="container">
@@ -775,7 +784,7 @@ async function refreshLiveMarket(loadHistory=false){
     for(const {sym,price,row} of updatedPrices){
       const previous=state.prices[sym]?.cur||price;
       state.prices[sym]={cur:price,prev:previous};
-      state.marketStats[sym]={change24h:Number(row.priceChangePercent),high24h:Number(row.highPrice),low24h:Number(row.lowPrice)};
+      state.marketStats[sym]={change24h:typeof row.priceChangePercent==='string'&&row.priceChangePercent.trim()!==''?Number(row.priceChangePercent):null,high24h:Number(row.highPrice),low24h:Number(row.lowPrice)};
     }
     let historyErrors=0;
     if(loadHistory){
@@ -965,7 +974,30 @@ function renderSidebar() {
   }).join(''):'<p style="font-size:12px;color:#aaa;">還沒有寵物</p>';
   populateMintSelect();
 }
+function getMarketPetView(mode, quoteUsable, stats, lastUpdatedAt, hasError){
+  const inactive=(label,detail)=>({face:'🐾',label,detail});
+  if(mode!=='live') return inactive('目前是模擬模式','切到即時行情後才顯示 Binance Spot 真實報價，不使用隨機價格判斷。');
+  const stamp=lastUpdatedAt?new Date(lastUpdatedAt).toLocaleString('zh-TW'):'';
+  if(!quoteUsable) return inactive(stamp?'行情已過期':'等待即時行情',stamp?'最後更新：'+stamp+'。暫不判斷方向。':'來源：Binance Spot。取得報價後才判斷方向。');
+  const changes=Object.keys(MARKET_PAIRS).map(sym=>[sym,stats?.[sym]?.change24h]);
+  if(changes.some(([,change])=>!Number.isFinite(change))) return inactive('行情資料不完整','收到五種幣的有效 24 小時漲跌後才判斷方向。');
+  const up=changes.filter(([,change])=>change>0).length;
+  const down=changes.filter(([,change])=>change<0).length;
+  const values=changes.map(([sym,change])=>sym+' '+(change>0?'+':'')+change.toFixed(2)+'%').join('、');
+  const label=up>=4?'近 24 小時偏強':down>=4?'近 24 小時偏弱':'近 24 小時漲跌分歧';
+  return {face:up>=4?'😺':down>=4?'🙀':'😐',
+    label:label+(hasError?'（上次資料）':''),
+    detail:'Binance Spot（USDT 交易對）｜'+up+' 漲、'+down+' 跌、'+(changes.length-up-down)+' 平｜'+values+'｜更新：'+stamp};
+}
+function renderMarketPet(){
+  const view=getMarketPetView(state.marketMode,hasUsableMarketQuote(),state.marketStats,state.marketMeta.lastUpdatedAt,Boolean(state.marketMeta.error));
+  for(const [id,value] of [['marketPetFace',view.face],['marketPetLabel',view.label],['marketPetDetail',view.detail]]){
+    const element=document.getElementById(id);
+    if(element.textContent!==value) element.textContent=value;
+  }
+}
 function renderPriceBar() {
+  renderMarketPet();
   const isLive=state.marketMode==='live';
   const quoteUsable=hasUsableMarketQuote();
   const sourceLabel=isLive?'Binance Spot 即時行情（USDT）':'本機隨機模擬行情';
