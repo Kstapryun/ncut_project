@@ -4,7 +4,7 @@
 
 **[線上操作](https://kstapryun.github.io/ncut_project/) · [專題架構與設計決策](./docs/architecture.md)**
 
-[第三章開發規格](./docs/chapter-03.md) · [第一輪工作單](./docs/roadmap.md) · [驗收計畫](./docs/test-cases.md) · [開發入口](./CLAUDE.md)
+[第三章開發規格](./docs/chapter-03.md) · [第四章寵物設計](./docs/chapter-04.md) · [第一輪工作單](./docs/roadmap.md) · [驗收計畫](./docs/test-cases.md) · [開發入口](./CLAUDE.md)
 
 ## 專題要解決的問題
 
