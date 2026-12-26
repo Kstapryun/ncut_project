@@ -4,7 +4,7 @@
 
 **[線上操作](https://kstapryun.github.io/ncut_project/) · [專題架構與設計決策](./docs/architecture.md)**
 
-[區塊鏈應用與七筆歷史紀錄](./docs/blockchain.md) · [第三章開發規格](./docs/chapter-03.md) · [第四章寵物設計](./docs/chapter-04.md) · [第一輪工作單](./docs/roadmap.md) · [驗收計畫](./docs/test-cases.md) · [開發入口](./CLAUDE.md)
+[區塊鏈應用與七筆歷史紀錄](./docs/blockchain.md) · [第三章開發規格](./docs/chapter-03.md) · [第四章寵物設計](./docs/chapter-04.md) · [分階段進度與實機畫面](./docs/progress.md) · [分期工作單](./docs/roadmap.md) · [驗收計畫](./docs/test-cases.md) · [開發入口](./CLAUDE.md)
 
 新版以**金融資訊、區塊鏈應用、寵物養成**為三大核心。玩家可以從以太狐的市場資訊出發，到觀測站查區塊與歷史事件，分辨價格、帳本和鏈上證據。這是新版設計目標。
 
