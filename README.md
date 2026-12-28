@@ -4,7 +4,7 @@
 
 **[線上操作](https://kstapryun.github.io/ncut_project/) · [專題架構與設計決策](./docs/architecture.md)**
 
-[區塊鏈應用與七筆歷史紀錄](./docs/blockchain.md) · [第三章開發規格](./docs/chapter-03.md) · [第四章寵物設計](./docs/chapter-04.md) · [分階段進度與實機畫面](./docs/progress.md) · [分期工作單](./docs/roadmap.md) · [驗收計畫](./docs/test-cases.md) · [開發入口](./CLAUDE.md)
+[區塊鏈應用與七筆歷史紀錄](./docs/blockchain.md) · [第三章開發規格](./docs/chapter-03.md) · [第四章寵物設計](./docs/chapter-04.md) · [第四章審查與 R4 工作單](./docs/r4-plan.md) · [分階段進度與實機畫面](./docs/progress.md) · [分期工作單](./docs/roadmap.md) · [驗收計畫](./docs/test-cases.md) · [開發入口](./CLAUDE.md)
 
 新版以**金融資訊、區塊鏈應用、寵物養成**為三大核心。玩家可以從以太狐的市場資訊出發，到觀測站查區塊與歷史事件，分辨價格、帳本和鏈上證據。這是新版設計目標。
 
@@ -15,7 +15,7 @@
 | 進度 | 內容 |
 | --- | --- |
 | 現有網頁原型 V5.3 | 公開或模擬行情、虛擬買賣、寵物表情、區間位置、進化與圖鑑 |
-| 本機待整合 | 行情理解任務、作答紀錄及匯出 |
+| 本機開發版 | 行情理解任務、虛擬帳本、每日觀察、觀察樹與 R4A 基礎家園。見[進度與畫面](./docs/progress.md)，尚未發布至線上操作頁 |
 | 既有鏈上實驗 | Ethereum Sepolia 舊合約留下 1 筆部署、4 筆鑄造、2 筆進化，原始交易可直接查閱 |
 | 區塊鏈開發規劃 | 多鏈架構先做 Ethereum 主網唯讀觀測與 Sepolia 歷史任務，後續將重要養成里程碑存證 |
 | 新版規劃 | 用天氣區分市場漲跌、用體型顯示投入比重，搭配互動養成、浮空島家園和桌面與手機同步 |
