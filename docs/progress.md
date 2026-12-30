@@ -17,8 +17,9 @@
 | **R4C 成長與照顧** | [孵化命名](screens/r4c-egg.png) · [滿級履歷](screens/r4c-day14.png) | **119/119**。另有 Chrome 跨日模擬，首次買入存檔失敗另見修正紀錄 | `claude/20261228-210205-r4c-growth-care-22e261` · `e5801c5` |
 | **R4C.1 首購復原** | [故障情境與驗收](test-cases.md) | **127/127**，三種尺寸複測首次存檔失敗，尚未發布 | `claude/20261229-215345-r4c1-egg-recovery-9af426` · `b1c6db7` |
 | **R4D 個性與共同回憶** | [手機前後對照](screens/r4d-compare.png) · [兩種性格與示範](#r4d) | **145/145**，三種尺寸複測，未發布 | `claude/20261229-220426-r4d-personality-memories-f9c82c` · `6b40cc6` |
-| 5.3 討論與展示規劃 | [一座橋的玩法](chapter-05.md#island-growth) · [展示條件](demo-readiness.md) | 90 秒案例和研究觀察表，地圖尚待選定 | `claude/20261229-220426-ch05-3-demo-milestones-3940f7` |
-| 5.2 / 5.3 探索設計 | [90 秒文字試玩](island-walkthrough.md#s1) | 5.2 八項方向確認，5.3 為提案。手帳和解鎖未上線 | `claude/20261228-210206-ch05-island-exploration-e7b774` |
+| **5.3 成長足跡與 5.4 討論** | [確認的路線](chapter-05.md#island-growth) · [三格配置實測與新提案](chapter-05.md#home-design) | 5.3 八項與足跡納入架構。5.4 等待選擇，地圖和足跡尚未開發 | `claude/20261230-210455-ch05-trails-54-016034` |
+| 5.3 討論與展示規劃 | [一座橋的玩法](chapter-05.md#island-growth) · [展示條件](demo-readiness.md) | 保留早期 90 秒案例和研究觀察表，選擇見上列 | `claude/20261229-220426-ch05-3-demo-milestones-3940f7` |
+| 5.2 / 5.3 探索設計 | [90 秒文字試玩](island-walkthrough.md#s1) | 當時確認 5.2，5.3 的決定見上列。手帳和解鎖未上線 | `claude/20261228-210206-ch05-island-exploration-e7b774` |
 | 5.1 / 5.2 浮空島 | [家園成長與天氣](chapter-05.md) | 5.1 八項確認，5.2 的後續決定見上一列 | `claude/20261228-204405-ch05-weather-85b9fd` |
 | 4.5 / 4.6 養成設計 | [專長圖鑑、技能樹與性格示例](chapter-04.md) | 已確認。R4C 先做等級進化，R4D 先做兩種性格，專長圖鑑仍在規劃 | `claude/20261226-214900-ch04-personality-17f651` |
 | 4.7 技能設計 | [熟練度、配點與跨日練習](chapter-04.md) | 4.7 方向已確認，尚未實作 | `claude/20261226-223328-ch04-skills-3d3486` |
