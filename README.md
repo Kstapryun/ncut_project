@@ -15,12 +15,12 @@
 | 進度 | 內容 |
 | --- | --- |
 | 現有網頁原型 V5.3 | 公開或模擬行情、虛擬買賣、寵物表情、區間位置、進化與圖鑑 |
-| 本機開發版 | 行情理解任務、虛擬帳本、每日觀察、觀察樹、R4A 基礎家園、R4B 天氣與寵物回家、R4C 孵化與等級進化、R4D 兩種性格與共同回憶。見[進度與畫面](./docs/progress.md)，尚未發布至線上操作頁 |
+| 本機開發版 | 行情理解任務、虛擬帳本、每日觀察、觀察樹、R4A 基礎家園、R4B 天氣與寵物回家、R4C 孵化與等級進化、R4D 兩種性格與共同回憶、[R4E 跨日故事與技能](./docs/progress.md#r4e)。見[進度與畫面](./docs/progress.md)，尚未發布至線上操作頁 |
 | 既有鏈上實驗 | Ethereum Sepolia 舊合約留下 1 筆部署、4 筆鑄造、2 筆進化，原始交易可直接查閱 |
 | 區塊鏈開發規劃 | 多鏈架構先做 Ethereum 主網唯讀觀測與 Sepolia 歷史任務，後續將重要養成里程碑存證 |
 | 新版規劃 | 用天氣區分市場漲跌、用體型顯示投入比重，搭配互動養成、浮空島家園和桌面與手機同步 |
 
-**[新版實測畫面](./docs/screens/r4d-tour.png) · [給老師的三分鐘展示流程與口試準備](./docs/demo-readiness.md) · [5.3 探索與成長足跡](./docs/chapter-05.md#island-growth) · [5.4 布置實測與討論](./docs/chapter-05.md#home-design)**
+**[R4E 手機試玩](./docs/screens/r4e-story-home.png) · [給老師的三分鐘展示流程與口試準備](./docs/demo-readiness.md) · [5.3 探索與成長足跡](./docs/chapter-05.md#island-growth) · [5.4 布置實測與討論](./docs/chapter-05.md#home-design)**
 
 ## 第一次展示
 
