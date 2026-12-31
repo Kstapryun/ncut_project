@@ -18,6 +18,7 @@
 | **R4C.1 首購復原** | [故障情境與驗收](test-cases.md) | **127/127**，三種尺寸複測首次存檔失敗，尚未發布 | `claude/20261229-215345-r4c1-egg-recovery-9af426` · `b1c6db7` |
 | **R4D 個性與共同回憶** | [手機前後對照](screens/r4d-compare.png) · [兩種性格與示範](#r4d) | **145/145**，三種尺寸複測，未發布 | `claude/20261229-220426-r4d-personality-memories-f9c82c` · `6b40cc6` |
 | **R4E 技能與故事** | [試玩三步](screens/r4e-story-home.png) · [技能、回顧與驗收](#r4e) | **164/164**，測試時鐘確認跨日、相框及失敗重試，未發布 | `claude/20261230-210454-r4e-skills-story-15e527` · `343ef85` |
+| **5.5 生活紀念照與 5.6 討論** | [設計決議](chapter-05.md#island-life) · [相簿選項](chapter-05.md#island-journal) · [翻面文字試玩](island-walkthrough.md#s13) | 已選每週生活照。手帳翻面與開橋另驗收 | `claude/20261231-211432-ch05-5-life-56-53473f` |
 | **[ISLAND-01 主島首頁](#island01)** | [手機](screens/island-t07-390.png) · [桌機](screens/island-t07-1280.png) · [換成本看表情](screens/island-cost-pair.png) | **187/187**，從主島看三個訊號，預覽與保存家具，保留儀表板。本機試作 | `claude/20261231-151655-island-01-art-home-5dc5bd` · `6e3d33a` |
 | **5.4 專屬小角落與 5.5 討論** | [5.4 決議](chapter-05.md#home-design) · [5.5 八個選項](chapter-05.md#island-life) · [試玩邀請](island-walkthrough.md#s9) | 5.4 八項與專屬小角落納入架構，家具互動與角色偏好分期驗收 | `claude/20261231-151657-ch05-4-corners-55-0c74ec` |
 | **5.3 成長足跡與 5.4 討論** | [確認的路線](chapter-05.md#island-growth) · [三格配置實測與新提案](chapter-05.md#home-design) | 此版先確認 5.3。5.4 的決定見上列，地圖和足跡尚未開發 | `claude/20261230-210455-ch05-trails-54-016034` |
