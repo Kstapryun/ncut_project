@@ -20,7 +20,7 @@
 | 區塊鏈開發規劃 | 多鏈架構先做 Ethereum 主網唯讀觀測與 Sepolia 歷史任務，後續將重要養成里程碑存證 |
 | 新版規劃 | 用天氣區分市場漲跌、用體型顯示投入比重，搭配互動養成、浮空島家園和桌面與手機同步 |
 
-**[陪小橘聽雨和每週生活照](./docs/screens/life-pair.png) · [主島手機畫面](./docs/screens/island-t07-390.png) · [5.5 屋簷下的木椅，文字試玩](./docs/island-walkthrough.md#s9) · [R4E 手機試玩](./docs/screens/r4e-story-home.png) · [給老師的三分鐘展示流程與口試準備](./docs/demo-readiness.md) · [5.3 探索與成長足跡](./docs/chapter-05.md#island-growth) · [5.4 布置與小角落](./docs/chapter-05.md#home-design) · [5.5 陪伴與紀念照](./docs/chapter-05.md#island-life) · [5.6 相簿和手帳選項](./docs/chapter-05.md#island-journal) · [翻相簿文字試玩](./docs/island-walkthrough.md#s13)**
+**[陪小橘聽雨和每週生活照](./docs/screens/life-pair.png) · [主島手機畫面](./docs/screens/island-t07-390.png) · [5.5 屋簷下的木椅，文字試玩](./docs/island-walkthrough.md#s9) · [R4E 手機試玩](./docs/screens/r4e-story-home.png) · [給老師的三分鐘展示流程與口試準備](./docs/demo-readiness.md) · [5.3 探索與成長足跡](./docs/chapter-05.md#island-growth) · [5.4 布置與小角落](./docs/chapter-05.md#home-design) · [5.5 陪伴與紀念照](./docs/chapter-05.md#island-life) · [5.6 相簿與手帳](./docs/chapter-05.md#island-journal) · [5.7 天氣圖鑑與探索獎勵](./docs/chapter-05.md#weather-collection) · [晴天試玩](./docs/island-walkthrough.md#s19) · [翻相簿文字試玩](./docs/island-walkthrough.md#s13)**
 
 ## 第一次展示
 
